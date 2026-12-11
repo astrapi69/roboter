@@ -68,10 +68,15 @@ public class MouseExtensions
 	 *            the component
 	 *
 	 * @return true if the mouse position is in the bounds of the given {@link Component} object
-	 *         otherwise false
+	 *         otherwise false; false for a component that is not showing, as
+	 *         {@link Component#getMousePosition()} answers for one
 	 */
 	public static boolean isMouseWithin(Component component)
 	{
+		if (!component.isShowing())
+		{
+			return false;
+		}
 		Point mousePosition = MouseExtensions.getMousePosition();
 		Rectangle bounds = component.getBounds();
 		bounds.setLocation(component.getLocationOnScreen());

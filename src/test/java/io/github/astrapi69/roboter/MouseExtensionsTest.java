@@ -26,13 +26,11 @@ package io.github.astrapi69.roboter;
 
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assumptions.assumeFalse;
 
 import java.awt.GraphicsEnvironment;
 import java.awt.HeadlessException;
-import java.awt.IllegalComponentStateException;
 import java.awt.Point;
 import java.awt.Robot;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -73,11 +71,10 @@ public class MouseExtensionsTest
 	}
 
 	@Test
-	@DisplayName("today: asking about a component that is not showing throws (#29)")
-	void isMouseWithin_throws_whenTheComponentIsNotShowing()
+	@DisplayName("the pointer is not within a component that is not showing (#29)")
+	void isMouseWithin_isFalse_whenTheComponentIsNotShowing()
 	{
-		assertThrows(IllegalComponentStateException.class,
-			() -> MouseExtensions.isMouseWithin(new JPanel()));
+		assertFalse(MouseExtensions.isMouseWithin(new JPanel()));
 	}
 
 	@Test
