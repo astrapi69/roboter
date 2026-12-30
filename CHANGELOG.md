@@ -11,6 +11,7 @@ CHANGED:
   version-catalog-update to 1.1.3 and versions to 0.67.0
 - update of dependency lombok to new version 1.18.48, which is needed at compile time only
 - update of test dependencies junit-jupiter to version 6.1.3 and junit-jupiter-extensions to 2
+- the javadoc jar holds no web fonts any more, which made it about 4 MB larger; the pages use the fonts of the system
 
 Version 3
 -------------
