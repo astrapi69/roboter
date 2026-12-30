@@ -1,6 +1,17 @@
 ## Change log
 ----------------------
 
+Version 3.1-SNAPSHOT
+-------------
+
+CHANGED:
+
+- update of gradle to new version 9.9.4
+- update of gradle plugins: lombok to version 9.8.3, own-display and test-results-complete to 1.1, spotless to 8.12.0,
+  version-catalog-update to 1.1.3 and versions to 0.67.0
+- update of dependency lombok to new version 1.18.48, which is needed at compile time only
+- update of test dependencies junit-jupiter to version 6.1.3 and junit-jupiter-extensions to 2
+
 Version 3
 -------------
 
